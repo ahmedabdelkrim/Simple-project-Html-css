@@ -1,0 +1,31 @@
+.header-wrapper{
+    width: 100%;
+}
+.navbar{
+    display: none;
+}
+.hero-image{
+    min-height:250px;
+    
+}
+.hero-section{
+    position:static;
+}
+.hero-descrtption{
+    width:80%;
+    left: 10%;
+    padding: 20px;
+    top: 300px;
+}
+.hero-descrtption h1 a{
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+.blogs-section{
+    margin-top: 16rem;
+
+}
+.single-post{
+    flex-basis: 100%;
+}
+
